@@ -4,8 +4,8 @@ Pierwszym krokiem jest stworzenie pliku konfiguracyjnego db_data_config.json, na
 
 Poniżej znajduje się fragment naszej konfiguracji:
 
-`[`
-  `{`
+`[
+  {`
    `"database": "Northwind",          `
    `"collection": "supplier",         `
    `"count": 20,            `
