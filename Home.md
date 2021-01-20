@@ -5,11 +5,11 @@
 # Do zrealizowania
 
 # Skład zespołu
-* Mateusz Gałka
+* **Mateusz Gałka**
 Nazwa na github: lambdaforg
-* Dawid Karaś
-Nazwa na github: dawkaras
-* Kacper Kondratek
-Nazwa na github: kKondratek
-* Krzysztof Wicher
-Nazwa na github: krwicher
+* **Dawid Karaś**
+Nazwa na github: **dawkaras**
+* **Kacper Kondratek**
+Nazwa na github: **kKondratek**
+* **Krzysztof Wicher**
+Nazwa na github: **krwicher**
