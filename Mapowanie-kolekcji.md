@@ -2,13 +2,13 @@ Mapowanie kolekcji w przypadku naszego projektu jest dość prostym elementem ko
 @Document(collection = "nazwa kolekcji")
 dane w klasie mogą być w kilku formatach, głównie korzystamy z typów prostych (np. String), typów złożonych (np. obiekt) oraz tablic. Pola przykładowego dokumentu w Javie mogą wyglądać tak:
 @Id
-public int id;
-public String companyName;
-public String contactName;
-public String contactTitle;
-public String address;
-public String city;
-public String region;
+public int id;  
+public String companyName;  
+public String contactName;  
+public String contactTitle;  
+public String address;  
+public String city;  
+public String region; 
 public String country;
 public String phone;
 public String fax;
