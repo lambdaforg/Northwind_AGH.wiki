@@ -8,6 +8,7 @@
 * [Konfiguracja bazy danych w projekcie](https://github.com/lambdaforg/Northwind_AGH/wiki/Konfiguracja-bazy-danych-w-projekcie)
 * [Generowanie przykładowych danych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-przyk%C5%82adowych-danych)
 # Baza danych
+* [Mapowanie kolekcji](https://github.com/lambdaforg/Northwind_AGH/wiki/Mapowanie-kolekcji)
 # Autentykacja użytkownika
 # Składanie zamówień
 # Filtracja
