@@ -5,19 +5,33 @@ Pierwszym krokiem jest stworzenie pliku konfiguracyjnego db_data_config.json, na
 Poniżej znajduje się fragment naszej konfiguracji:
 
 `[
+
   {
-   "database": "Northwind",          
-   "collection": "supplier",         
-   "count": 20,            
-   "content": {                       
+
+   "database": "Northwind",
+   
+   "collection": "supplier",
+ 
+   "count": 20,
+
+   "content": {
+
      "_id": {
+
        ...
-     },      
-     "companyName": {
-       "type": "faker",
-       "unique": true,
-       "method": "Company",
+
      },
+
+     "companyName": {
+
+       "type": "faker",
+
+       "unique": true,
+
+       "method": "Company",
+
+     },
+
    ...`
 Gotowy plik konfiguracyjny podajemy jako argument programu pobranego z repozytorium w następujący sposób:
 mongodatagen -f db_data_config.json
