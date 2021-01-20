@@ -21,4 +21,5 @@ Poniżej znajduje się fragment naszej konfiguracji:
     ...`
 
 Gotowy plik konfiguracyjny podajemy jako argument programu pobranego z repozytorium w następujący sposób:
-mongodatagen -f db_data_config.json
+
+`mongodatagen -f db_data_config.json`
