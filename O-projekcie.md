@@ -1,8 +1,3 @@
-# Projekt systemu realizującego operacje na bazie danych Northwind
-Informatyka (niestacjonarne), **Bazy Danych 2020**
-_AGH Wydział Informatyki, Elektroniki i Telekomunikacji_
-
-# O projekcie
 Projekt realizowany na studiach niestacjonarnych, na kierunku informatyka w roku akademickim 2020/2021 na Wydziale Informatyki, Elektroniki i Telekomunikacji w ramach przedmiotu **Bazy danych**.
 
 # Cel projektu
