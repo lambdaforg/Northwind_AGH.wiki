@@ -4,6 +4,7 @@
 ***
 # Konfiguracja projektu
 * [Instalacja MongoDB](https://github.com/lambdaforg/Northwind_AGH/wiki/Instalacja-MongoDB)
+* [Tworzenie projektu Java Spring Boot](https://github.com/lambdaforg/Northwind_AGH/wiki/Tworzenie-projektu-Java-Spring-Boot)
 # Baza danych
 # Autentykacja użytkownika
 # Składanie zamówień
