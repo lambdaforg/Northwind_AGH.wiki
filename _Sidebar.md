@@ -6,4 +6,5 @@
 # Baza danych
 # Autentykacja użytkownika
 # Składanie zamówień
+# Filtracja
 # Raporty
