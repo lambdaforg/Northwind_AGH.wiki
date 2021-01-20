@@ -14,6 +14,7 @@ dane w klasie mogą być w kilku formatach, głównie korzystamy z typów prosty
 > public String fax;  
 > public ArrayList<String> orders;  
 > public CustomerDemographic customerDemographic;  
+
 Bardzo ważnym elementem jest atrybut  
 `@Id`  
 który jest kluczem podstawowym w dokumencie. Możemy zauważyć kilka różnych typów pól, przykładem pola złożonego, które jest obiektem jest pole
