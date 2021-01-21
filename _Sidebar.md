@@ -7,7 +7,10 @@
 * [Tworzenie projektu Java Spring Boot](https://github.com/lambdaforg/Northwind_AGH/wiki/Tworzenie-projektu-Java-Spring-Boot)
 * [Konfiguracja bazy danych w projekcie](https://github.com/lambdaforg/Northwind_AGH/wiki/Konfiguracja-bazy-danych-w-projekcie)
 * [Generowanie przykładowych danych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-przyk%C5%82adowych-danych)
+* [Testowanie i uruchomienie aplikacji]
+* [Tworzenie obrazu dockera]
 # Baza danych
+* [Modelowanie bazy]
 * [Mapowanie kolekcji](https://github.com/lambdaforg/Northwind_AGH/wiki/Mapowanie-kolekcji)
 * [Generowanie unikalnych kluczy podstawowych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-unikalnych-kluczy-podstawowych)
 * [Zarządzanie kolekcjami](https://github.com/lambdaforg/Northwind_AGH/wiki/Zarz%C4%85dzanie-kolekcjami)
