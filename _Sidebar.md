@@ -9,6 +9,7 @@
 * [Generowanie przykładowych danych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-przyk%C5%82adowych-danych)
 # Baza danych
 * [Mapowanie kolekcji](https://github.com/lambdaforg/Northwind_AGH/wiki/Mapowanie-kolekcji)
+* [Generowanie unikalnych kluczy podstawowych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-unikalnych-kluczy-podstawowych)
 # Autentykacja użytkownika
 # Składanie zamówień
 # Filtracja
