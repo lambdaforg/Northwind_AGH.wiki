@@ -13,6 +13,7 @@
 * [Zarządzanie kolekcjami](https://github.com/lambdaforg/Northwind_AGH/wiki/Zarz%C4%85dzanie-kolekcjami)
 * [Obsługa widoków](https://github.com/lambdaforg/Northwind_AGH/wiki/Obs%C5%82uga-widok%C3%B3w)
 # Autentykacja użytkownika
+* [System rejestracji i logowania](https://github.com/lambdaforg/Northwind_AGH/wiki/System-rejestracji-i-logowania)
 # Składanie zamówień
 # Filtracja
 # Raporty
