@@ -13,6 +13,7 @@ Atrybut metody obsługuje typ zaptania (POST, GET, PUT, DELETE), natomiast w kon
 > <div th:fragment="products" >  
 
 dzięki wprowadzaniu do div'a nazwy products możemy korzystać z niego w funkcji stworzonej w kontrolerze.  
+
 > httpServletRequest.isUserInRole('ADMIN')  
 
 Metoda zwraca wartość boolean zależna od roli użytkownika   
