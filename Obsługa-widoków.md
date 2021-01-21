@@ -10,7 +10,8 @@ a odpowiednie metody pod odpowiednimi adresami będą zwracać wybrane widoki np
 >     }  
 
 Atrybut metody obsługuje typ zaptania (POST, GET, PUT, DELETE), natomiast w konstruktorze możemy podać ściężkę zapytania jeśli ma być inna niż domyślna. Kolejnum krokiem będzie stworzenie widoku w formacie HTML. Stosując Thymeleaf możemy w prosty sposób wysyłać stworzone widoki do odpowiednich zapytań klientów. Wymaga to jedynie dodawania do znaczników odpowiednich atrybutów np.:  
-> <div th:fragment="products" >  
+
+> &lt;div th:fragment="products" >  
 
 dzięki wprowadzaniu do div'a nazwy products możemy korzystać z niego w funkcji stworzonej w kontrolerze.  
 
