@@ -10,6 +10,7 @@
 # Baza danych
 * [Mapowanie kolekcji](https://github.com/lambdaforg/Northwind_AGH/wiki/Mapowanie-kolekcji)
 * [Generowanie unikalnych kluczy podstawowych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-unikalnych-kluczy-podstawowych)
+* [Zarządzanie kolekcjami](https://github.com/lambdaforg/Northwind_AGH/wiki/Zarz%C4%85dzanie-kolekcjami)
 # Autentykacja użytkownika
 # Składanie zamówień
 # Filtracja
