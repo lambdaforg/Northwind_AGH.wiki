@@ -14,9 +14,11 @@ Dokument stworzony w celu autentykacji i autoryzacji użytkownika.
 Dokument, który wygląda identycznie jak tabela Category  
 ![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)  
 ## Dokument Product
-Dokument Product
+Dokument Product wygląda identycznie jak tabela z bazy Northwind
 ![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)  
 ## Dokument Role
+Dokument Role wygląda identycznie jak tabela z bazy Northwind
 ![role](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/role.png?raw=true)
 ## Tabela Supplier
+Dokument Supplier wygląda identycznie jak tabela z bazy Northwind
 ![supplier](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/supplier.png?raw=true)
