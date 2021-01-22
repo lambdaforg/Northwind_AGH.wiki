@@ -1,0 +1,4 @@
+Tworząc zamówienie musimy być zarejestrowanym i zalogowanym użytkownikiem. Stworzyliśmy prosty mechanizm, którego większa część jest po stronie frontendu. Użytkownik ma możliwość dodawać przedmioty do koszyka za pomocą przycisku dodaj do koszyka. Po dodaniu produktów, w zakładce koszyk mamy do uzupełnienia wszystkie dane odnośnie zamówienia i dodatkowo mamy listę dodanych produktów. Z tego miejsca jesteśmy w stanie ja edytować, zwiększać ilość, czy też usuwać produkt:
+![lista produktów w koszyku](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/Zrzut%20ekranu%202021-01-22%20155233.png?raw=true)
+
+Zarówna po stronie serwera jak i przeglądarki dodaliśmy kontrolę ilości produktów, by nie było możliwości dodania produktu do koszyka, gdy została wyczerpana jego ilość.  
