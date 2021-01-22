@@ -11,14 +11,14 @@ Order była główną tabelą, która skorzystała ze zmiany bazy z relacyjnej n
 Dokument stworzony w celu autentykacji i autoryzacji użytkownika.  
 ![user](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/user.png?raw=true)  
 ## Dokument Category
-Dokument, który wygląda identycznie jak tabela Category  
+Dokument, który wygląda identycznie jak tabela Category   
 ![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)  
 ## Dokument Product
-Dokument Product wygląda identycznie jak tabela z bazy Northwind
+Dokument Product wygląda identycznie jak tabela z bazy Northwind  
 ![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)  
 ## Dokument Role
-Dokument Role wygląda identycznie jak tabela z bazy Northwind
+Dokument Role wygląda identycznie jak tabela z bazy Northwind  
 ![role](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/role.png?raw=true)
 ## Tabela Supplier
-Dokument Supplier wygląda identycznie jak tabela z bazy Northwind
+Dokument Supplier wygląda identycznie jak tabela z bazy Northwind  
 ![supplier](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/supplier.png?raw=true)
