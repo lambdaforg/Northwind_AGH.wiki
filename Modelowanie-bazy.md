@@ -8,10 +8,13 @@ Schemat bazy danych wygląda następująco:
 Order była główną tabelą, która skorzystała ze zmiany bazy z relacyjnej na dokumentową, na stanie się dokumentem z możliwością zagnieżdżenia informacji, powtórzenia pewnych danych, tak zwanej redundancji danych, na korzyść wygody w tworzeniu zapytań, raportów. Będące osobną tabelą szczegóły zamówienia zostały zastąpione zagnieżdżonym dokumentem zawierającym te same informacje i nie wymagającym bycia osobnym dokumentem w naszej opinii.  
 ![order](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/order.png?raw=true)  
 ## Dokument User
+Dokument stworzony w celu autentykacji i autoryzacji użytkownika.  
 ![user](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/user.png?raw=true)  
 ## Dokument Category
+Dokument, który wygląda identycznie jak tabela Category  
 ![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)  
 ## Dokument Product
+Dokument Product
 ![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)  
 ## Dokument Role
 ![role](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/role.png?raw=true)
