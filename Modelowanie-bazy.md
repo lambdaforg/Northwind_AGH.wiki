@@ -4,7 +4,6 @@ Schemat bazy danych wygląda następująco:
 ![baza northwind](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/BazaNorthwind_tabele.png?raw=true)
 
 # Implementacja bazy dokumentowej MongoDB
-Zaimplementowane przez nas
 ## Tabela Order
 ![order](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/order.png?raw=true)
 ## Tabela User
