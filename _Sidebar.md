@@ -9,7 +9,7 @@
 * [Generowanie przykładowych danych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-przyk%C5%82adowych-danych)
 * [Tworzenie i uruchomienie obrazu dockera](https://github.com/lambdaforg/Northwind_AGH/wiki/Tworzenie-i-uruchomienie-obrazu-dockera)
 # Baza danych
-* [Modelowanie bazy]
+* [Modelowanie bazy](https://github.com/lambdaforg/Northwind_AGH/wiki/Modelowanie-bazy)
 * [Mapowanie kolekcji](https://github.com/lambdaforg/Northwind_AGH/wiki/Mapowanie-kolekcji)
 * [Generowanie unikalnych kluczy podstawowych](https://github.com/lambdaforg/Northwind_AGH/wiki/Generowanie-unikalnych-kluczy-podstawowych)
 * [Zarządzanie kolekcjami](https://github.com/lambdaforg/Northwind_AGH/wiki/Zarz%C4%85dzanie-kolekcjami)
