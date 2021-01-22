@@ -4,15 +4,16 @@ Schemat bazy danych wygląda następująco:
 ![baza northwind](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/BazaNorthwind_tabele.png?raw=true)
 
 # Implementacja bazy dokumentowej MongoDB
-## Tabela Order
-![order](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/order.png?raw=true)
-## Tabela User
-![user](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/user.png?raw=true)
-## Tabela Category
-![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)
-## Tabela Product
-![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)
-## Tabela Role
+## Dokument Order
+Order była główną tabelą, która skorzystała ze zmiany bazy z relacyjnej na dokumentową, na stanie się dokumentem z możliwością zagnieżdżenia informacji, powtórzenia pewnych danych, tak zwanej redundancji danych, na korzyść wygody w tworzeniu zapytań, raportów. Będące osobną tabelą szczegóły zamówienia zostały zastąpione zagnieżdżonym dokumentem zawierającym te same informacje i nie wymagającym bycia osobnym dokumentem w naszej opinii.  
+![order](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/order.png?raw=true)  
+## Dokument User
+![user](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/user.png?raw=true)  
+## Dokument Category
+![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)  
+## Dokument Product
+![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)  
+## Dokument Role
 ![role](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/role.png?raw=true)
 ## Tabela Supplier
 ![supplier](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/supplier.png?raw=true)
