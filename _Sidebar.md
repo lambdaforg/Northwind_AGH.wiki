@@ -15,7 +15,7 @@
 * [Zarządzanie kolekcjami](https://github.com/lambdaforg/Northwind_AGH/wiki/Zarz%C4%85dzanie-kolekcjami)
 * [Obsługa widoków](https://github.com/lambdaforg/Northwind_AGH/wiki/Obs%C5%82uga-widok%C3%B3w)
 # Raporty
-* [Tworzenie raportów]
+* [Tworzenie raportów](https://github.com/lambdaforg/Northwind_AGH/wiki/Tworzenie-raport%C3%B3w)
 # Funkcjonalności dodatkowe
 * [System rejestracji i logowania](https://github.com/lambdaforg/Northwind_AGH/wiki/System-rejestracji-i-logowania)
 * [Składanie zamówień przez koszyk](https://github.com/lambdaforg/Northwind_AGH/wiki/Sk%C5%82adanie-zam%C3%B3wie%C5%84-przez-koszyk)
