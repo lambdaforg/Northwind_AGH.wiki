@@ -6,42 +6,14 @@ Schemat bazy danych wygląda następująco:
 # Implementacja bazy dokumentowej MongoDB
 Zaimplementowane przez nas
 ## Tabela Order
-> {  
->     "_id": 1000,   
->     "orderDate": {  
->         "$date": "2019-10-31T19:05:13.000Z"  
->     },  
->     "requireDate": {  
->         "$date": "2019-11-02T19:05:13.000Z"  
->     },  
->     "shippedDate": {  
->         "$date": "2019-11-05T19:05:13.000Z"  
->     },  
->     "freight": 0,   
->     "shipName": "Cristopher Luettgen",  
->     "shipAddress": "Mount",  
->     "shipCity": "Keelyton",  
->     "shipRegion": "Missouri",  
->     "shipPostalCode": "55430",  
->     "shipCountry": "Tuvalu",  
->     "orderDetails": [{  
->         "productID": 1000,  
->         "unitPrice": 106,  
->         "quantity": 8  
->     }, {  
->         "productID": 1001,  
->         "unitPrice": 110,  
->         "quantity": 8  
->     }, {  
->         "productID": 1002,  
->         "unitPrice": 397,  
->         "quantity": 3  
->     }],  
->     "_class": "com.northwind.entities.Order"  
-> }  
-
-## Tabela Category
-## Tabela Product
-## Tabela Role
-## Tabela Supplier
+![order](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/order.png?raw=true)
 ## Tabela User
+![user](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/user.png?raw=true)
+## Tabela Category
+![category](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/category.png?raw=true)
+## Tabela Product
+![product](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/product.png?raw=true)
+## Tabela Role
+![role](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/role.png?raw=true)
+## Tabela Supplier
+![supplier](https://github.com/lambdaforg/Northwind_AGH/blob/master/docs/supplier.png?raw=true)
