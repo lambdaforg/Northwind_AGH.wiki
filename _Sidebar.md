@@ -18,5 +18,5 @@
 * [Tworzenie raportów]
 # Funkcjonalności dodatkowe
 * [System rejestracji i logowania](https://github.com/lambdaforg/Northwind_AGH/wiki/System-rejestracji-i-logowania)
-* Składanie zamówień przez koszyk
-* [System filtracji]
+* [Składanie zamówień przez koszyk]
+* [System filtracji](https://github.com/lambdaforg/Northwind_AGH/wiki/System-filtracji-i-sortowania)
